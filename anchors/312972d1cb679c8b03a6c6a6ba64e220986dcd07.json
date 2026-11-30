@@ -1,0 +1,20 @@
+{
+  "anchored_at": "2026-11-30T20:00:03+00:00",
+  "artifact": "sha256 over the ASCII commit sha",
+  "artifact_sha256": "0e7e96143d3211d2d53b8993dd56502e6e74778320dada62dcca918ed8136dab",
+  "commit": "312972d1cb679c8b03a6c6a6ba64e220986dcd07",
+  "rekor": {
+    "integratedTime": 1796068803,
+    "integratedTimeUTC": "2026-11-30T20:00:03+00:00",
+    "logID": "c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d",
+    "logIndex": 4190824280,
+    "url": "https://rekor.sigstore.dev",
+    "uuid": "108e9186e8c5677a4552e1dcad874baf9e956fdfa1231afb49d1edfd4c95fe13e4f8993b9fa7119e"
+  },
+  "verify": [
+    "printf '%s' 312972d1cb679c8b03a6c6a6ba64e220986dcd07 | sha256sum",
+    "rekor-cli search --sha sha256:0e7e96143d3211d2d53b8993dd56502e6e74778320dada62dcca918ed8136dab",
+    "rekor-cli get --log-index 4190824280  # integratedTime = when this commit provably existed",
+    "public key: KEY.pub.pem in this repo"
+  ]
+}
