@@ -1,0 +1,54 @@
+{
+  "away": "JAX",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": 7.125440000000001,
+    "total": 0.07
+  },
+  "game_id": "2026_13_JAX_CHI",
+  "gameday": "2026-12-06",
+  "ghost_post_id": "6b0fb50e973509049323b0ed",
+  "ghost_published_at": "2026-12-02T06:05:02.000Z",
+  "home": "CHI",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": true,
+    "line_drift_warn": false,
+    "low_total_warn": false,
+    "mid_high_total_boost": true,
+    "qb_injury_warn": false,
+    "total_drift_warn": false
+  },
+  "internal_tier": "STRONG",
+  "internal_tier_reason": "0-7pt vegas spread",
+  "kickoff_utc": "2026-12-06T18:00:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": -3.5,
+    "total": 47.5
+  },
+  "model": {
+    "home_win_prob": 0.3585,
+    "projected_spread": 3.6254400000000007,
+    "spread": 3.6254400000000007,
+    "total": 47.57
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-02T06:05:03+00:00",
+  "research_url": "/research/picks/nfl-week-13-jaguars-vs-bears-2026-12-06",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "away",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "over",
+  "week": 13
+}
