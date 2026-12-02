@@ -1,0 +1,54 @@
+{
+  "away": "MIA",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": 6.60904,
+    "total": 3.71
+  },
+  "game_id": "2026_13_MIA_DEN",
+  "gameday": "2026-12-06",
+  "ghost_post_id": "6b10258e973509049323b0f8",
+  "ghost_published_at": "2026-12-02T14:05:02.000Z",
+  "home": "DEN",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": false,
+    "line_drift_warn": true,
+    "low_total_warn": false,
+    "mid_high_total_boost": false,
+    "qb_injury_warn": false,
+    "total_drift_warn": true
+  },
+  "internal_tier": "SKIP_WARN",
+  "internal_tier_reason": "2 warn flag(s) AND 0 boost flags",
+  "kickoff_utc": "2026-12-06T21:05:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": -16.5,
+    "total": 36.5
+  },
+  "model": {
+    "home_win_prob": 0.76,
+    "projected_spread": -9.89096,
+    "spread": -9.89096,
+    "total": 40.21
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-02T14:05:02+00:00",
+  "research_url": "/research/picks/nfl-week-13-dolphins-vs-broncos-2026-12-06",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "away",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "over",
+  "week": 13
+}
