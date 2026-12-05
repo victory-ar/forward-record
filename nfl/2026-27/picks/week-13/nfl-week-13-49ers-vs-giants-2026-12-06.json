@@ -1,0 +1,54 @@
+{
+  "away": "SF",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": 6.0456,
+    "total": 0.47
+  },
+  "game_id": "2026_13_SF_NYG",
+  "gameday": "2026-12-06",
+  "ghost_post_id": "6b147c7e973509049323b11d",
+  "ghost_published_at": "2026-12-05T21:05:02.000Z",
+  "home": "NYG",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": true,
+    "line_drift_warn": true,
+    "low_total_warn": false,
+    "mid_high_total_boost": true,
+    "qb_injury_warn": false,
+    "total_drift_warn": false
+  },
+  "internal_tier": "PRIME",
+  "internal_tier_reason": "road favorite + model agrees",
+  "kickoff_utc": "2026-12-06T18:00:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": 6.5,
+    "total": 46.0
+  },
+  "model": {
+    "home_win_prob": 0.2,
+    "projected_spread": 12.5456,
+    "spread": 12.5456,
+    "total": 46.47
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-05T21:05:02+00:00",
+  "research_url": "/research/picks/nfl-week-13-49ers-vs-giants-2026-12-06",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "away",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "over",
+  "week": 13
+}
