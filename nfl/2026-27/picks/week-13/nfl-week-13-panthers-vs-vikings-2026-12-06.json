@@ -1,0 +1,54 @@
+{
+  "away": "CAR",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": 6.229919999999998,
+    "total": -2.54
+  },
+  "game_id": "2026_13_CAR_MIN",
+  "gameday": "2026-12-06",
+  "ghost_post_id": "6b14524f973509049323b115",
+  "ghost_published_at": "2026-12-05T18:05:03.000Z",
+  "home": "MIN",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": true,
+    "line_drift_warn": true,
+    "low_total_warn": false,
+    "mid_high_total_boost": false,
+    "qb_injury_warn": false,
+    "total_drift_warn": false
+  },
+  "internal_tier": "FADE",
+  "internal_tier_reason": "market spread 7.0pt in 7-14pt fade bucket",
+  "kickoff_utc": "2026-12-06T21:25:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": -7.0,
+    "total": 44.5
+  },
+  "model": {
+    "home_win_prob": 0.5376,
+    "projected_spread": -0.7700800000000015,
+    "spread": -0.7700800000000015,
+    "total": 41.96
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-05T18:05:03+00:00",
+  "research_url": "/research/picks/nfl-week-13-panthers-vs-vikings-2026-12-06",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "away",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "under",
+  "week": 13
+}
