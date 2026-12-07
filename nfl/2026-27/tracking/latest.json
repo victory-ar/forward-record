@@ -4,7 +4,7 @@
     "summary": "The backtest figures cited in the 2026-27 pre-registration (PRIME spread 62.83%, PRIME_TOT 63.5%) were withdrawn on 2026-05-17: the audit harness had feature lookahead. Leak-free recompute: spread |edge| ≥ 6 is 51.1% against the close (95% CI 45.2% to 57.0%), PRIME_TOT 44.3% straight-up. The forward test proceeds and is reported as a test of a break-even-or-below signal.",
     "url": "/insights/nfl-2026-27-pre-registration-correction"
   },
-  "last_updated": "2026-11-30T20:00:02.366086+00:00",
+  "last_updated": "2026-12-07T20:00:02.480852+00:00",
   "next_update_at": null,
   "notes": [
     "Tier rows show the leak-free backtest recompute alongside the running forward (live) figures; the withdrawn 2026-04-30 anchors are kept struck through for the record. Forward columns are blank until games are graded.",
@@ -18,6 +18,105 @@
   ],
   "pick_definition": "A pick is a research post published before kickoff (and committed to the public forward record at that moment). Games that clear the PRIME filter at some hourly snapshot but never inside the publication window get no post and are not picks.",
   "picks": [
+    {
+      "actual_score": null,
+      "edge": 6.37,
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "market_line": -6.5,
+      "matchup": "DAL @ SEA",
+      "model_line": -0.13400000000000034,
+      "post_url": "/research/picks/nfl-week-13-cowboys-vs-seahawks-2026-12-08",
+      "published_at": "2026-12-06T00:05:02.000Z",
+      "result": "PENDING",
+      "side": "DAL",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
+    {
+      "actual_score": {
+        "away": 17,
+        "home": 30
+      },
+      "edge": 6.23,
+      "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "market_line": -7.0,
+      "matchup": "CAR @ MIN",
+      "model_line": -0.7700800000000015,
+      "post_url": "/research/picks/nfl-week-13-panthers-vs-vikings-2026-12-06",
+      "published_at": "2026-12-05T18:05:03.000Z",
+      "result": "LOSS",
+      "side": "CAR",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
+    {
+      "actual_score": {
+        "away": 10,
+        "home": 41
+      },
+      "edge": 6.61,
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "market_line": -16.5,
+      "matchup": "MIA @ DEN",
+      "model_line": -9.89096,
+      "post_url": "/research/picks/nfl-week-13-dolphins-vs-broncos-2026-12-06",
+      "published_at": "2026-12-02T14:05:02.000Z",
+      "result": "LOSS",
+      "side": "MIA",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
+    {
+      "actual_score": {
+        "away": 9,
+        "home": 27
+      },
+      "edge": 7.13,
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "market_line": -3.5,
+      "matchup": "JAX @ CHI",
+      "model_line": 3.6254400000000007,
+      "post_url": "/research/picks/nfl-week-13-jaguars-vs-bears-2026-12-06",
+      "published_at": "2026-12-02T06:05:02.000Z",
+      "result": "LOSS",
+      "side": "JAX",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
+    {
+      "actual_score": {
+        "away": 12,
+        "home": 20
+      },
+      "edge": -6.0,
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "market_line": -6.0,
+      "matchup": "LAC @ TB",
+      "model_line": -12.0044,
+      "post_url": "/research/picks/nfl-week-13-chargers-vs-buccaneers-2026-12-06",
+      "published_at": "2026-12-04T04:05:02.000Z",
+      "result": "WIN",
+      "side": "TB",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
+    {
+      "actual_score": {
+        "away": 33,
+        "home": 23
+      },
+      "edge": 6.05,
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "market_line": 6.5,
+      "matchup": "SF @ NYG",
+      "model_line": 12.5456,
+      "post_url": "/research/picks/nfl-week-13-49ers-vs-giants-2026-12-06",
+      "published_at": "2026-12-05T21:05:02.000Z",
+      "result": "WIN",
+      "side": "SF",
+      "tier": "PRIME_SPREAD",
+      "week": 13
+    },
     {
       "actual_score": {
         "away": 17,
@@ -924,7 +1023,7 @@
   "schema_version": 1,
   "season": "2026-27",
   "season_status": "amber",
-  "signals_unpublished": 22,
+  "signals_unpublished": 21,
   "tiers": [
     {
       "backtest": {
@@ -952,14 +1051,14 @@
       },
       "filter": "|edge| ≥ 6",
       "forward": {
-        "accuracy": 0.4444,
-        "ci_lower": 0.2751,
-        "ci_upper": 0.6282,
-        "losses": 15,
-        "n_graded": 27,
+        "accuracy": 0.4375,
+        "ci_lower": 0.2811,
+        "ci_upper": 0.6078,
+        "losses": 18,
+        "n_graded": 32,
         "pushes": 0,
-        "roi": -0.1515,
-        "wins": 12
+        "roi": -0.1648,
+        "wins": 14
       },
       "key": "PRIME_SPREAD",
       "label": "PRIME spread",
