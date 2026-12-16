@@ -1,0 +1,54 @@
+{
+  "away": "SF",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": 8.00768,
+    "total": -3.51
+  },
+  "game_id": "2026_15_SF_LAC",
+  "gameday": "2026-12-17",
+  "ghost_post_id": "6b221bfe7ea81a5ce91f1591",
+  "ghost_published_at": "2026-12-16T05:05:02.000Z",
+  "home": "LAC",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": true,
+    "line_drift_warn": true,
+    "low_total_warn": false,
+    "mid_high_total_boost": false,
+    "qb_injury_warn": false,
+    "total_drift_warn": false
+  },
+  "internal_tier": "FADE",
+  "internal_tier_reason": "market spread 11.0pt in 7-14pt fade bucket",
+  "kickoff_utc": "2026-12-18T01:15:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": 11.0,
+    "total": 50.0
+  },
+  "model": {
+    "home_win_prob": 0.2,
+    "projected_spread": 19.00768,
+    "spread": 19.00768,
+    "total": 46.49
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-16T05:05:02+00:00",
+  "research_url": "/research/picks/nfl-week-15-49ers-vs-chargers-2026-12-18",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "away",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "under",
+  "week": 15
+}
