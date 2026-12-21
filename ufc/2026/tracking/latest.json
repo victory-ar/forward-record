@@ -433,7 +433,7 @@
       "su_model_priced": 6
     }
   ],
-  "last_updated": "2026-12-14T20:10:03.138024+00:00",
+  "last_updated": "2026-12-21T20:10:03.114182+00:00",
   "model_version": "ufc_ensemble_v1",
   "notes": [
     "Every fight the production model priced before the bell since the live record began, graded against the official result. A prediction counts only if it was stamped before the event's start time; nothing is back-filled, and nothing is dropped except draws and no contests, which have no winner to grade.",
