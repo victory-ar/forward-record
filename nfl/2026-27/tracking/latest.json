@@ -4,7 +4,7 @@
     "summary": "The backtest figures cited in the 2026-27 pre-registration (PRIME spread 62.83%, PRIME_TOT 63.5%) were withdrawn on 2026-05-17: the audit harness had feature lookahead. Leak-free recompute: spread |edge| ≥ 6 is 51.1% against the close (95% CI 45.2% to 57.0%), PRIME_TOT 44.3% straight-up. The forward test proceeds and is reported as a test of a break-even-or-below signal.",
     "url": "/insights/nfl-2026-27-pre-registration-correction"
   },
-  "last_updated": "2026-12-14T20:00:01.856337+00:00",
+  "last_updated": "2026-12-21T20:00:02.057529+00:00",
   "next_update_at": null,
   "notes": [
     "Tier rows show the leak-free backtest recompute alongside the running forward (live) figures; the withdrawn 2026-04-30 anchors are kept struck through for the record. Forward columns are blank until games are graded.",
@@ -18,6 +18,40 @@
   ],
   "pick_definition": "A pick is a research post published before kickoff (and committed to the public forward record at that moment). Games that clear the PRIME filter at some hourly snapshot but never inside the publication window get no post and are not picks.",
   "picks": [
+    {
+      "actual_score": {
+        "away": 27,
+        "home": 24
+      },
+      "edge": 6.05,
+      "kickoff_utc": "2026-12-21T01:20:00+00:00",
+      "market_line": -3.5,
+      "matchup": "DET @ MIN",
+      "model_line": 2.55016,
+      "post_url": "/research/picks/nfl-week-15-lions-vs-vikings-2026-12-21",
+      "published_at": "2026-12-16T06:05:06.000Z",
+      "result": "WIN",
+      "side": "DET",
+      "tier": "PRIME_SPREAD",
+      "week": 15
+    },
+    {
+      "actual_score": {
+        "away": 31,
+        "home": 21
+      },
+      "edge": 8.01,
+      "kickoff_utc": "2026-12-18T01:15:00+00:00",
+      "market_line": 11.0,
+      "matchup": "SF @ LAC",
+      "model_line": 19.00768,
+      "post_url": "/research/picks/nfl-week-15-49ers-vs-chargers-2026-12-18",
+      "published_at": "2026-12-16T05:05:02.000Z",
+      "result": "LOSS",
+      "side": "SF",
+      "tier": "PRIME_SPREAD",
+      "week": 15
+    },
     {
       "actual_score": {
         "away": 10,
@@ -513,23 +547,6 @@
     },
     {
       "actual_score": {
-        "away": 10,
-        "home": 13
-      },
-      "edge": 6.48,
-      "kickoff_utc": "2026-10-18T17:00:00+00:00",
-      "market_line": 4.0,
-      "matchup": "BAL @ CLE",
-      "model_line": 10.480594,
-      "post_url": "/research/picks/nfl-week-6-ravens-vs-browns-2026-10-18",
-      "published_at": "2026-10-16T14:05:08.000Z",
-      "result": "LOSS",
-      "side": "BAL",
-      "tier": "PRIME_SPREAD",
-      "week": 6
-    },
-    {
-      "actual_score": {
         "away": 25,
         "home": 14
       },
@@ -559,6 +576,23 @@
       "published_at": "2026-10-14T05:05:02.000Z",
       "result": "LOSS",
       "side": "ATL",
+      "tier": "PRIME_SPREAD",
+      "week": 6
+    },
+    {
+      "actual_score": {
+        "away": 10,
+        "home": 13
+      },
+      "edge": 6.48,
+      "kickoff_utc": "2026-10-18T17:00:00+00:00",
+      "market_line": 4.0,
+      "matchup": "BAL @ CLE",
+      "model_line": 10.480594,
+      "post_url": "/research/picks/nfl-week-6-ravens-vs-browns-2026-10-18",
+      "published_at": "2026-10-16T14:05:08.000Z",
+      "result": "LOSS",
+      "side": "BAL",
       "tier": "PRIME_SPREAD",
       "week": 6
     },
@@ -1043,7 +1077,7 @@
   "schema_version": 1,
   "season": "2026-27",
   "season_status": "amber",
-  "signals_unpublished": 22,
+  "signals_unpublished": 23,
   "tiers": [
     {
       "backtest": {
@@ -1071,14 +1105,14 @@
       },
       "filter": "|edge| ≥ 6",
       "forward": {
-        "accuracy": 0.4118,
-        "ci_lower": 0.2632,
-        "ci_upper": 0.5789,
-        "losses": 20,
-        "n_graded": 34,
+        "accuracy": 0.4167,
+        "ci_lower": 0.271,
+        "ci_upper": 0.579,
+        "losses": 21,
+        "n_graded": 36,
         "pushes": 0,
-        "roi": -0.2139,
-        "wins": 14
+        "roi": -0.2045,
+        "wins": 15
       },
       "key": "PRIME_SPREAD",
       "label": "PRIME spread",
