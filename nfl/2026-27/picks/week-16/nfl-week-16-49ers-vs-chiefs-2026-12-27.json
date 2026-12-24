@@ -1,0 +1,54 @@
+{
+  "away": "SF",
+  "convention": "spread negative = home favored; total = combined points; edge = model minus market",
+  "edge": {
+    "spread": -8.611007999999998,
+    "total": 0.44
+  },
+  "game_id": "2026_16_SF_KC",
+  "gameday": "2026-12-27",
+  "ghost_post_id": "6b2d6cde7ea81a5ce91f15c4",
+  "ghost_published_at": "2026-12-24T19:05:02.000Z",
+  "home": "KC",
+  "internal_flags": {
+    "early_season_boost": false,
+    "high_edge_warn": false,
+    "high_mc_var_boost": true,
+    "line_drift_warn": true,
+    "low_total_warn": false,
+    "mid_high_total_boost": true,
+    "qb_injury_warn": false,
+    "total_drift_warn": false
+  },
+  "internal_tier": "STRONG",
+  "internal_tier_reason": "0-7pt vegas spread",
+  "kickoff_utc": "2026-12-27T21:25:00+00:00",
+  "kind": "nfl_pick",
+  "market": {
+    "spread": 3.0,
+    "total": 47.0
+  },
+  "model": {
+    "home_win_prob": 0.6622,
+    "projected_spread": -5.611007999999999,
+    "spread": -5.611007999999999,
+    "total": 47.44
+  },
+  "public_rule": {
+    "history": "2026-10-02: publication filter corrected to the pre-registered |edge| >= 6; before this date only the internal 'road favorite' subset was posted. Games that qualified and were not posted are counted as unpublished signals on /performance, not back-filled as picks.",
+    "model_spread_source": "effective_spread",
+    "spread": "abs(model_spread - market_spread) >= 6",
+    "version": "2026-10-02"
+  },
+  "recorded_at_utc": "2026-12-24T19:05:02+00:00",
+  "research_url": "/research/picks/nfl-week-16-49ers-vs-chiefs-2026-12-27",
+  "season": 2026,
+  "source": "scripts/publish_nfl_research.py",
+  "spread_side": "home",
+  "tiers": {
+    "spread": "PRIME",
+    "total": null
+  },
+  "totals_side": "over",
+  "week": 16
+}
